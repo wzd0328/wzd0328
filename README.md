@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/研究方向-多模态表征学习-6C63FF?style=flat-square" />
 <img src="https://img.shields.io/badge/研究方向-VLM_后训练-00A0E9?style=flat-square" />
-<img src="https://img.shields.io/badge/研究方向-跨语言图文检索-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/研究方向-图文检索-8A2BE2?style=flat-square" />
 
 <br/>
 
